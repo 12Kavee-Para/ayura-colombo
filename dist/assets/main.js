@@ -302,6 +302,11 @@
       const unmount=window.AyuraTransitions?.mountSections(page);
       setupPage(page,reduced,offline,{signal:owner.signal});
       onScroll();
+      // Text Reveal 02 runs after fonts load, and again after a page swap.
+      if(window.textReveal02){
+        if(reduced?.matches??reduced)page.querySelectorAll('[data-reveal-02]').forEach(el=>el.style.visibility='visible');
+        else document.fonts.ready.then(()=>window.textReveal02(page));
+      }
       return ()=>{owner.abort();unmount?.()};
     }
     if(!offline&&window.AyuraTransitions&&document.documentElement.hasAttribute('data-fade-transition')){

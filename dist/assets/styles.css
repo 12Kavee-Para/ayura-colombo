@@ -773,3 +773,9 @@ main>[data-st-01]:not([data-st-01="pin"]){will-change:transform}
 .header{transition:transform .25s,background-color .25s}
 html.roots-full .header:not(:focus-within){transform:translateY(-100%)}
 @media(max-width:760px){.roots-art{--roots-still:url("roots-still-960.webp")}}
+
+/* The animated Roots art must not depend on server.mjs: static hosts such as Vercel never run it. */
+.roots-play{display:grid}
+.roots-art{--roots-motion:url("roots-motion.webp")}
+@media(max-width:760px){.roots-art{--roots-motion:url("roots-motion-960.webp")}}
+[data-reveal-02]{visibility:hidden}

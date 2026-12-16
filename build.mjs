@@ -12,6 +12,11 @@ for(const file of ['gsap.min.js','ScrollTrigger.min.js']){
   if(existsSync(from))copyFileSync(from,to);
   if(!existsSync(to))throw Error('Run npm ci --offline to install GSAP.');
 }
+copyFileSync('src/SplitText.min.js','dist/assets/SplitText.min.js');
+// Home page text reveal (Text Reveal 02). Collapsed treatment details are left alone.
+const reveal=body=>body.replace(/<section[\s\S]*?<\/section>/g,s=>s.replace(/<(h[1-3]|p)(?=[\s>])/g,(m,t,i)=>
+  t==='p'&&s.slice(0,i).includes('class="treatment-row')?m
+  :`${m} data-reveal-02="${t==='p'?'words':'chars'}"${s.startsWith('<section class="hero"')?'':' data-scroll'}`));
 const c=JSON.parse(readFileSync('src/clinic.json','utf8'));
 const base='https://'+c.domain;
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -144,7 +149,7 @@ return `<div class="arrival">
   </div>
 </section>
 </div>
-<section class="mission scene" id="mission" data-st-01="reveal" data-st-y="145" data-st-opacity="0.45" data-st-overlay="#062c2e" aria-labelledby="mission-title">
+<section class="mission scene" id="mission" aria-labelledby="mission-title">
   ${picture('scalp-massage','100vw')}
   <div class="wrap"><div class="scene-copy">
     <h2 class="tag" id="mission-title">Our mission</h2>
@@ -152,7 +157,7 @@ return `<div class="arrival">
     <p>Our mission is to give every guest unhurried, personal care. Tell us where you feel tension and what feels comfortable. Together, we’ll choose the Sri Lankan herbs, massage oils and pressure for your session.</p>
   </div></div>
 </section>
-<section class="vision scene" id="vision" data-st-01="parallax" data-st-y="300" data-st-opacity="0.55" data-st-overlay="#062c2e" aria-labelledby="vision-title">
+<section class="vision scene" id="vision" aria-labelledby="vision-title">
   ${picture('pavilion','100vw')}
   <div class="wrap"><div class="scene-copy">
     <h2 class="tag" id="vision-title">Our vision</h2>
@@ -255,7 +260,9 @@ ${missing?'<meta name="robots" content="noindex">':`<link rel="canonical" href="
 <link rel="stylesheet" href="${diskRoot}assets/styles.css">
 ${participates?`<script defer src="${diskRoot}assets/gsap.min.js"></script>
 <script defer src="${diskRoot}assets/ScrollTrigger.min.js"></script>
-<script defer src="${diskRoot}assets/transitions.js"></script>`:''}
+<script defer src="${diskRoot}assets/transitions.js"></script>
+<script defer src="${diskRoot}assets/SplitText.min.js"></script>
+<script defer src="${diskRoot}assets/reveal-02.js"></script>`:''}
 <script defer src="${diskRoot}assets/main.js"></script>
 ${contact?`<script defer src="${diskRoot}assets/schedule.js"></script><script defer src="${diskRoot}assets/form.js"></script>`:''}
 </head>
@@ -285,7 +292,7 @@ ${contact?`<script defer src="${diskRoot}assets/schedule.js"></script><script de
 </filter>
 </defs></svg>
 <a class="skip" href="#main">Skip to content</a>
-${nav}<main id="main" data-fade-page tabindex="-1" data-screen="${home?'home':'inside'}">${body}</main>${footer}
+${nav}<main id="main" data-fade-page tabindex="-1" data-screen="${home?'home':'inside'}">${home?reveal(body):body}</main><noscript><style>[data-reveal-02]{visibility:visible}</style></noscript>${footer}
 </body></html>`;
 const out='dist'+page;
 if(!missing)mkdirSync(out,{recursive:true});

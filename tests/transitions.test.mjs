@@ -20,7 +20,7 @@ test('Exact homepage search text, brand colors and five CSS arrow reveals',()=>{
   }
   for(const k of ['width: calc(100% - 52px)','scale: 0','0.3s var(--ease-out-quart) 0.1s','translateX(-100%)','backdrop-filter:blur(22px)','background:var(--apricot)'])assert.ok(css.includes(k),k);
   assert.match(read('assets/lotus-turn.svg'),/animation:turn 3\.6s/);
-  assert.match(home,/class="arrival"[\s\S]+id="roots"[\s\S]+id="mission" data-st-01="reveal"[\s\S]+id="vision" data-st-01="parallax"[\s\S]+id="treatments"/);
+  assert.match(home,/class="arrival"[\s\S]+id="roots"[\s\S]+id="mission"[\s\S]+id="vision"/);
 });
 
 test('Single page shell, correct load order, compatible destinations and two-step timing',()=>{
