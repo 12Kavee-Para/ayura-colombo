@@ -1,0 +1,21 @@
+{
+  "name": "ayura-colombo",
+  "version": "1.4.1",
+  "private": true,
+  "description": "AYURA Ayurvedic Wellness, Colombo",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "test": "node tests/site.test.mjs && node tests/homepage.test.mjs && node tests/transitions.test.mjs",
+    "test:browser": "node tests/browser.cjs",
+    "preview:offline": "node preview.mjs",
+    "inbox": "node server.mjs inbox",
+    "stats": "node server.mjs stats"
+  },
+  "dependencies": {
+    "gsap": "file:src/gsap-3.15.1-browser.tgz"
+  }
+}

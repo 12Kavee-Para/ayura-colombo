@@ -1,0 +1,287 @@
+{
+  "version": "1.4.1",
+  "baseline": "1.4.0",
+  "files": {
+    ".gitignore": "12639bf07663a5da317d88d50d81aeadf9b3f70ed2d759dbdf7f52dd72bfd0c8",
+    "QUALITY.md": "dbf24f05e80de8ce4a0e14f42574c2d4fa62cb657125df8672502ca393d477fc",
+    "README.md": "642a4e902c1e25b9b8b1229acaa55721b3cdd39369cda73dde741cad8555a924",
+    "SUPPORTIVE-PROCESSES.md": "c3747506951e6a432eb8fac463cbd91934bd27141f60dcf63e803a6050f82f46",
+    "build.mjs": "807ec528141a8fbf8da68ef80b77736e772ae962ffbdd04ff9151b0585c9c664",
+    "dist/404.html": "12634e72715653ba3a1f04673bbeef5b6dec18c5381c85147b504b75518067ed",
+    "dist/assets/FONT-LICENSE.txt": "c72012fed8ed4d902ea5e14bc7e85d1db6294543907465594b4c2972ae40091c",
+    "dist/assets/ScrollTrigger.min.js": "b5bb360661f478f0ff6ffa11500d8ce5e2b6aaf6f7288237cdca3aac9548035a",
+    "dist/assets/abhyanga-1200.webp": "80169e23146608bb1c06490879776caa3c790a620c9be3ca93385d2c795367e1",
+    "dist/assets/abhyanga-2048.webp": "1559db5c1322590c65cc13344c58766b7429e3c645c17fdce09e3a925e0d5f5c",
+    "dist/assets/abhyanga-640.webp": "9baeb87acc7cc303d69e2510171d8d0f61a3d24ad2ed4adfee72627a59e1b2dc",
+    "dist/assets/ayura-colombo.jpg": "f03958117b9713fdf1b2617e68e027c1099a9e85e82de836c86f89b975f6dc6e",
+    "dist/assets/ayura-forest.webp": "b9c617c9902ccbbfd58a214d16cee84abda4ea428ce376cd12665998be6173ca",
+    "dist/assets/ayura.jpg": "2b535d0b651bd3c15ae23e6b92e04abe64374dab37aab021c2ce0f2fde90eb88",
+    "dist/assets/body-massage-1200.webp": "3fc922a16e575f2551c41e171a1c206aa472ff2a1aac9dd1dad49ddbece858d9",
+    "dist/assets/body-massage-640.webp": "81d5d26fb6a74ee7c00e3a3a24abefef3fbed3efcd0227716d54e2eed96dbf1b",
+    "dist/assets/cormorant-garamond.woff2": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235",
+    "dist/assets/dm-sans.woff2": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+    "dist/assets/favicon.png": "e45bc95478c5ef7d9333c4f5c746c83d259a9be613db24d2d2d7ef73eddf050a",
+    "dist/assets/foot-massage-1200.webp": "78967a0da30e28ad6911896a12f4a2c16e455eb2b9d380ed7023a34900bce519",
+    "dist/assets/foot-massage-640.webp": "bf5e66d4be48d62ea023efb1321aff4e6a0094fe99cfb02ee4171033743f8cf9",
+    "dist/assets/foot-therapy-1200.webp": "33b6c22ba60391502895ea9b425c5cc63c2578a746137146b504905952f62c9d",
+    "dist/assets/foot-therapy-640.webp": "b9617b8838893218e994eeaca36d763d42c664121aac02a865d49f94563ec4d6",
+    "dist/assets/form.js": "025f8f2e768bc23ad763c073f11b07fbf5546226aa2cb7d07fd8bf623f5a10cf",
+    "dist/assets/gsap.min.js": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+    "dist/assets/hand-massage-1200.webp": "c05163c1c933d54b8f037275b500ec01d5919c8bac557cd667a3fe4a5d2298cc",
+    "dist/assets/hand-massage-640.webp": "6865d7d8a999f8cb2a89bf518e8f353e21cd0154ecac76c3ef96e47ef3209822",
+    "dist/assets/island-oils-1200.webp": "5c1a020f61b0f3d07b7182951132558835fa1066fe3de20eda2c2edd04982453",
+    "dist/assets/island-oils-1920.webp": "742c7be7f66f9f0f2d89352a8fb08ffd79d44a8e4788e90a1310670ca93fa86b",
+    "dist/assets/island-oils-640.webp": "bdd94ebf7417684b77aa5ba536f9ccfca64ec1b1374a57b9327ed31d3386f68e",
+    "dist/assets/lotus-still.svg": "e72e09861ccc2e1c84584ec17f982d76917db14a9b0804f2883ba3f9dd5945af",
+    "dist/assets/lotus-turn.svg": "7f5a4684012f4204e89b653d15214451a2218aefcd4f5b7380059bb07917adc7",
+    "dist/assets/lotus.webp": "49ab69ee9f5875fe8f7bb0d3b276a017c017bed933bd3250e2d640edaeea77f7",
+    "dist/assets/main.js": "6a74b0679371a6215ece30e98ef9dc55c270317f49f1c712559419593f75c405",
+    "dist/assets/mukha-lepa-640.webp": "56e3683ad8c3c3a5a133885441376416cb8e1f6e380ed413a9f445ac866d4583",
+    "dist/assets/mukha-lepa-880.webp": "eaf9a5f675aa43359c2a78e726cb0894424f222501e8a2a6c9be8f5197b6d5e6",
+    "dist/assets/pavilion-1200.webp": "29ecbdb9cb06ea8bbf5bc2ea688405d15c98d28e188e7bd234b28cf1dcdadeda",
+    "dist/assets/pavilion-1920.webp": "fc7282b1f505355e0215ac7383a6263d5b9242d16e2b85dcfc285ed15787fe0a",
+    "dist/assets/pavilion-640.webp": "3ae7ec5ee5c7ce88e63199fdf2fa0eae19c6d5a354b76b1984be2ec838946115",
+    "dist/assets/pinda-sweda-1200.webp": "6f6f5199b4bd7980acd17b926018507ec1e91e1fda4ce71cfe72978d5cabb6f0",
+    "dist/assets/pinda-sweda-1920.webp": "6cf6ef553d4ed970b500040ca13dc05cfb7260ca5b1dd87f6d466acf15a0dbc1",
+    "dist/assets/pinda-sweda-2048.webp": "d3a576124372885886b3851f5866401cca91d993417efcb7dec4cd46f0aec640",
+    "dist/assets/pinda-sweda-640.webp": "2c24656596c97a259ab97817ba1260feb9a8313363ac0f01760cace5099ed622",
+    "dist/assets/preparing-oil-1200.webp": "a73b928a798331689a5e9e6e1e56199ade3ddd68a4dcda3f5e511d37a6b41e3a",
+    "dist/assets/preparing-oil-640.webp": "8b7349152354b0bb12ce8d430c0ccf22974356f58b61530bde49bca108d8adaa",
+    "dist/assets/roots-2720.jpg": "d337bb862a38cd1d74f803ebd766f5b470b13c24627262907a23e53d3ac76cf9",
+    "dist/assets/roots.png": "ff93ef9e0c3ba1c30c8c1207a74de5e0cb87c007b9e1c1e06ccfb19ec655a2b7",
+    "dist/assets/scalp-massage-1200.webp": "01c4560647fe7f677d7f26bfab9c8b8b6541831255869590247ffc689ddab0d2",
+    "dist/assets/scalp-massage-2048.webp": "31b0f8c190332469d7d1aba43a50674ca9c9b3d196e8b9465e027d10287ccef3",
+    "dist/assets/scalp-massage-640.webp": "5eb3b08ff90909ba82929b42ca51c1858fed4880bbc3ca28082a893b33eaeef9",
+    "dist/assets/schedule.js": "118b41ecff322b5204cb6cb203c603b931979e0b6ae8273db089c213568f969a",
+    "dist/assets/shirodhara-1200.webp": "2f25fcebebe07129d2cb053ee577a1f836e1f5b7760b798fe2cdbaab307887f1",
+    "dist/assets/shirodhara-1920.webp": "c794f32ea5096391318332b8b95ee0a7d56417dfbc84c85941bd0721eb62862c",
+    "dist/assets/shirodhara-2048.webp": "e7778df1c5e45564f06a94d409575717c186f41cde4f9fda0cefa102162afdaa",
+    "dist/assets/shirodhara-640.webp": "3363d3da684937ad96c8ba078d6ece13b299882b0ed26d9e704e2e208b77adc8",
+    "dist/assets/shirodhara-pot-1200.webp": "9068054166e84924be02a51aa9409c8dcf8c893ca98cf65fbbdfc945a25bac8a",
+    "dist/assets/shirodhara-pot-640.webp": "da7e6f2803bf1d859086b6ddebe34faa338d4edfb0661b293df3624654a58a22",
+    "dist/assets/steam-and-facial.png": "bbf6d2fb5220f516318d57178bedc5cef9810caa4f84bf9ae38481965752469d",
+    "dist/assets/steamed-poultices-1200.webp": "e1fea9bcc90d8327a85ff998346d4e53d1c3518f09e21094d18e2d68c28d29e8",
+    "dist/assets/steamed-poultices-2048.webp": "e37931016cb60be0b9c68edb8dd8e14e00cfdead313d75f388c4e635e172e37b",
+    "dist/assets/steamed-poultices-640.webp": "4cefbbffd3b9f192814181c47e34d3da41b7da3a73d732bcdc5f28d114ed545f",
+    "dist/assets/styles.css": "9bb3240ca0d792fd92dc29d2f9a2477d2dce24fb2fc7fb3cba4ed5af03a38501",
+    "dist/assets/swedana-640.webp": "9d57e5ecf34a5edadc9985bb45c4804840e4faea7f41becf3f0783c0a7071db7",
+    "dist/assets/swedana-880.webp": "0e8ec559b42144a6cef37cf98e1e360434bd25888f7534c255552815afa2f21a",
+    "dist/assets/transitions.js": "ff28579f1fc71c26128e9b1a0e30f6c5f376a2ea8104822ad72affb739fc540d",
+    "dist/contact/index.html": "b555ccc7eaeef8c8485841371d05d698e222f5a24ea7f00a341f2826a5ca38be",
+    "dist/index.html": "4a4b2d9f136b7f75f3e5302fcbbf8683b22eca6191650b82ef884fab8a4560aa",
+    "dist/our-story/index.html": "29b4deefce6ce93ff08ba5e2257ab6c6021d94fc15d23276d05df1d4b15aa83c",
+    "dist/robots.txt": "43da8bbf0de38846e7fd8e676e70206419bc57472ded3ce2369341652082b072",
+    "dist/sitemap.xml": "f5a2420e2f11921da4946e755dddd1bbf22a2dcd39e93f741f48f8d51ac2d479",
+    "dist/treatments/abhyanga-oil-massage/index.html": "eca69a12afb8bff87cf1ef2654c3d9e6c99ab21557f6b5504eb5f55cf320e61e",
+    "dist/treatments/mukha-lepa-herbal-facial/index.html": "3cede7520df2710f6cec0c22536157ff347e7a84e6e43888fc140c565061ffbc",
+    "dist/treatments/pinda-sweda-poultice/index.html": "4ff317eee94297158d79d3d988d3bdf919b3714ca23b21c7336e0bdf1a70afc0",
+    "dist/treatments/shirodhara-therapy/index.html": "6c10f3ff587b39c92052b2d691414651a5592369d9bd90a9731964b803f74f4a",
+    "dist/treatments/swedana-herbal-steam-bath/index.html": "058fef600dddf0997a791221622da0de8744c80d3da34fad92cf0dbbe4c85e47",
+    "package-lock.json": "8749c3f9f98f6e9888fd2d1e4fa7c32c109114d80ffcd0a7fd15a61f1de94b4f",
+    "package.json": "85b93e1d34ebaf5fbed454023efe8b14f7b4eebd70f7304b5bf2e34e8df18bf1",
+    "preview.mjs": "b15caac8f3a99fcc64b08061017aa98001425c8c0c0648c747e95e5fce2f67d6",
+    "server.mjs": "897e61d40b7fe3fb644da652d43044e239cfb229f9e346330f310b5a614574cc",
+    "src/clinic.json": "ccd0a4b204e9acf3ee92a2e861597d8f247473cd2383191b7073e66ac10291bf",
+    "src/content.mjs": "de2bc177d7b7da1d5f3e1d472b6fb65123f5d57bd764a81ad528ed40b3c5b660",
+    "src/gsap-3.15.1-browser.tgz": "7501cdf4a732dc1f90969a0d94cf99176575b87ce40d5199e3f5932776a80562",
+    "src/icons.mjs": "0af56aeb3dc4d28b7ec4968c12cd91389b7acc4d263feab345d8da192c4521a5",
+    "src/sections.mjs": "23154fd0deae10bdd24f603828f20748d280702fae3221482171a8d5dbd32a47",
+    "tests/browser.cjs": "9cdb4b2f079c2768d07c3cf35ca798ed937b8316b6c0d05a5ba8d1bd8b1083d5",
+    "tests/homepage.test.mjs": "6f9f7dfd0442bb123964465409bc44e656620ea24987f0119f590ade30243858",
+    "tests/site.test.mjs": "275e276e340e260d3cbce0b0dd3029cd36438bd08ee003cf85b68a63192edea6",
+    "tests/transitions.test.mjs": "02ad15232d86059dd6a18fd58a55a79b30014231c57fd6cfec7918dfddcced74",
+    "update.mjs": "f7fcdbd0e86f417acee2580f09057ff54be642cde6b1409fc88a63be2b3d48b4",
+    "dist/assets/roots-motion-960.webp": "163774a038244f730e40b20c6c61038d68fa2cb8efc68e6d0f6202bac26de92b",
+    "dist/assets/roots-still-960.webp": "a367fb201d625ca4beb3958418b76059c0ff77391b0edead94dc3c25feceb990",
+    "dist/assets/roots-still.webp": "f2da2583d0311a4524a49ad5ded8a5f2929da5e1affccb9e2b0d1b5e2e702d6e",
+    "dist/assets/roots-motion.webp": "2cbf27d0178cfd2ec78d606b457fde75607544a9834ea9670efefdc9ea56301a"
+  },
+  "previous": {
+    ".gitignore": [
+      "01db755ec2b5a17402bc2165c9c1cb8a303f67a7f7c747b290e0188e3ca96ce7"
+    ],
+    "QUALITY.md": [
+      "0859585bbc9a6d6a10eab3af79db45aa03e3fc5d412571a8d3d2fa5693827349",
+      "26b34b534f2678b7ae16f937e3130ada1f98855b55391a7f5a4635a63679d5f9",
+      "0ed56e7f116824225d0ba441db1febaf6d1be0c62ff04217fc55825a7adb577e"
+    ],
+    "README.md": [
+      "db02a0c32d4aec6e1f7281d3e7aa7259f10a800313b1870e8af345dd230a074f",
+      "bbfef52bb477696ac63ccb39dce7b22a5cd3267491d014347253925a9fdd3f16",
+      "e5bf17fee11796a8cfa95b7e8b455ddcd8d856ecba0a3f18b656d99cd1d0a98c"
+    ],
+    "SUPPORTIVE-PROCESSES.md": [
+      "dac7132299488ee9eb191759e4177c17d9c6ac5497b792909010fc5e105b5b48",
+      "fbb31b8000bec10d6ccd689d4b01cd44c234a1a72a6fff7166eaa5b478f38534",
+      "9815b22ff582207f53a64d61a9cf051b7195f8fb46300785239b9829f87e46cd"
+    ],
+    "build.mjs": [
+      "79e38825cca7158b3a57a1b09709de0eddfa346196ed53f33c08a133ca29ad3a",
+      "a23ddaf77e3d4a8ced5399d38fab0fd841f5ed719a23691f0040b946caa95ce3",
+      "e18c0d4978c31d5ea993717074281d8bae8d19d1a42282e0059113a905ac0f77"
+    ],
+    "dist/404.html": [
+      "d442acb30f84c3ad808c9e5681904c7b73660c1888b48446b0d4d9910ec56856",
+      "12634e72715653ba3a1f04673bbeef5b6dec18c5381c85147b504b75518067ed"
+    ],
+    "dist/assets/ScrollTrigger.min.js": [
+      null,
+      "b5bb360661f478f0ff6ffa11500d8ce5e2b6aaf6f7288237cdca3aac9548035a"
+    ],
+    "dist/assets/abhyanga-2048.webp": [
+      null,
+      "1559db5c1322590c65cc13344c58766b7429e3c645c17fdce09e3a925e0d5f5c"
+    ],
+    "dist/assets/ayura-forest.webp": [
+      null,
+      "b9c617c9902ccbbfd58a214d16cee84abda4ea428ce376cd12665998be6173ca"
+    ],
+    "dist/assets/gsap.min.js": [
+      null,
+      "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    ],
+    "dist/assets/lotus-still.svg": [
+      null,
+      "e72e09861ccc2e1c84584ec17f982d76917db14a9b0804f2883ba3f9dd5945af"
+    ],
+    "dist/assets/lotus-turn.svg": [
+      null,
+      "7f5a4684012f4204e89b653d15214451a2218aefcd4f5b7380059bb07917adc7"
+    ],
+    "dist/assets/main.js": [
+      "fc0d9bf97a526b7ff5ec61feac2fe8a97a1e0ccb1cbc2e83b2c7da2c8fd4e965",
+      "82b5bcb8105743a7583b39698f0cca15a82a86b3aaff78088839f9abb4432278",
+      "0cad90620b2fb471175b5b301f497f5dd903cdca2b2ffca0f7a139204efaf8b6"
+    ],
+    "dist/assets/pinda-sweda-2048.webp": [
+      null,
+      "d3a576124372885886b3851f5866401cca91d993417efcb7dec4cd46f0aec640"
+    ],
+    "dist/assets/roots-2720.jpg": [
+      null
+    ],
+    "dist/assets/roots.png": [
+      null,
+      "ff93ef9e0c3ba1c30c8c1207a74de5e0cb87c007b9e1c1e06ccfb19ec655a2b7"
+    ],
+    "dist/assets/scalp-massage-2048.webp": [
+      null,
+      "31b0f8c190332469d7d1aba43a50674ca9c9b3d196e8b9465e027d10287ccef3"
+    ],
+    "dist/assets/shirodhara-2048.webp": [
+      null,
+      "e7778df1c5e45564f06a94d409575717c186f41cde4f9fda0cefa102162afdaa"
+    ],
+    "dist/assets/steam-and-facial.png": [
+      null,
+      "bbf6d2fb5220f516318d57178bedc5cef9810caa4f84bf9ae38481965752469d"
+    ],
+    "dist/assets/steamed-poultices-2048.webp": [
+      null,
+      "e37931016cb60be0b9c68edb8dd8e14e00cfdead313d75f388c4e635e172e37b"
+    ],
+    "dist/assets/styles.css": [
+      "20802b8b1a297e58119d8dfacecaad2075c5194cf1908c14131d57c41bed4987",
+      "a1de1cefc3fce54134824f74985609bf360c14a2c9d30258aeb4243e72d2ea68",
+      "cc028633ea856b56077d3f89d1e1bf866e178d9fb9a8d833336c6bbdaa5ce6e5"
+    ],
+    "dist/assets/transitions.js": [
+      "0db3cdecfa95260b5cc5d238cb2c3d3f6b1c65d0bf642cc0c6d5c3ee2e8c2398",
+      null,
+      "ff28579f1fc71c26128e9b1a0e30f6c5f376a2ea8104822ad72affb739fc540d"
+    ],
+    "dist/contact/index.html": [
+      "c2fb0a3fe4dce16f4ef10db2318f0b67bb8da4d3632bbba544dc44794d9b3d6c",
+      "b555ccc7eaeef8c8485841371d05d698e222f5a24ea7f00a341f2826a5ca38be"
+    ],
+    "dist/index.html": [
+      "39d3124f627a2519a64487aeef157b2a30db23f8ae07747fa7d3a51477b0961b",
+      "8917d51da0e432ca75c4ad4c48c7b210ab8e47f1359656bd17c62ce396e1e364",
+      "39b4d5f24d9c2c2c2306f21e560e200b849f41467050b9616b6d1177015ea349"
+    ],
+    "dist/our-story/index.html": [
+      "9f7c6a17d21d103747cd599afd20e3db33f5a0be7216098cc1274b72db013ac6",
+      "6289593416da9852ecec35e010b3f30da686fbb528ab6d7046d08032ed544eda",
+      "29b4deefce6ce93ff08ba5e2257ab6c6021d94fc15d23276d05df1d4b15aa83c"
+    ],
+    "dist/treatments/abhyanga-oil-massage/index.html": [
+      "8a698eb0f420a7b25097abcedc61cdcc28d3f77915d4e1d94df01c88cf28ab7a",
+      "2f203ba6fea358266e4e0bb5d1558001ff733b85bcf71c811ec980359679580e",
+      "eca69a12afb8bff87cf1ef2654c3d9e6c99ab21557f6b5504eb5f55cf320e61e"
+    ],
+    "dist/treatments/mukha-lepa-herbal-facial/index.html": [
+      "e7eab63959b7a31313dfb0f2aa4592f3a91ca14c9a6bf70f8dcb645be03ca351",
+      "e0f9ed5f13a646fa16bb9efdd5a423f5ece67bc34ef0a50153767a045cc71c07",
+      "3cede7520df2710f6cec0c22536157ff347e7a84e6e43888fc140c565061ffbc"
+    ],
+    "dist/treatments/pinda-sweda-poultice/index.html": [
+      "42c00f5654b61d1a09e9315495be0046bce9fa6e9e7c060c071cb17aa37d3f5f",
+      "cc700d1c83e443de4146897a972c43cbf2b860ed858a52ae19c490173e7cf95e",
+      "4ff317eee94297158d79d3d988d3bdf919b3714ca23b21c7336e0bdf1a70afc0"
+    ],
+    "dist/treatments/shirodhara-therapy/index.html": [
+      "ed0023f76044ac58f91e9b1260ecb4f2ed1a1d7aab81140fce73dcc935a29bd0",
+      "e21d225cd130b5247bb545ada1e2afa28c590c762087eed78df3663cdd68534d",
+      "6c10f3ff587b39c92052b2d691414651a5592369d9bd90a9731964b803f74f4a"
+    ],
+    "dist/treatments/swedana-herbal-steam-bath/index.html": [
+      "982af55bdf4aac7943926942fbb440776d9db8953e183207a5ba0c3d2601f2c3",
+      "3ca8ef5f246f4872fd7f75c26fed9c022ef5e0e17ed868f3eab2ac7634cdcd89",
+      "058fef600dddf0997a791221622da0de8744c80d3da34fad92cf0dbbe4c85e47"
+    ],
+    "package-lock.json": [
+      "971b82e1323a18493dfc4a9dd6ce1260ecaefe6f689f6a05813805d0d9bfeae6",
+      null,
+      "c2d321b599c2b255df23bf84f1d72845156c838b5d702c17c2e8365f9d355c2d"
+    ],
+    "package.json": [
+      "6164da64f1b1ccb0fd8b55bab5e159344bc59dfed94a5bad85002be5828634e2",
+      "870363512c359c85862f1f78a1a78d08d47d73fe3100beb16e5a2eb372f91d69",
+      "b2f8f77c3e3cb317a6184470bfb512b41701af2ecd3d9c2c3030ca4a731243d7"
+    ],
+    "preview.mjs": [
+      "e15f68a9b7b7f5fd01cc43bc19eb11de453d4a736b2132e645058d9f57f62024",
+      "d735f74bd34e385bb9961f459c7a018515aeaa280192472037b4d0789906986e",
+      "d80f188900b9df209399fa4a3cdb9d070617c80bb4496fe24b8116722c85c429"
+    ],
+    "release.json": [
+      "d44f083497b0d26068d89f59deeb2a58f8703dbf0b9a58b15268d9acde3509cb",
+      "ce3147a766ee1b4c22a4ab982beaf3f4bafb5814b43581296e11aafc52ee436a",
+      "8b5ee392a556d22ca25d3658b9ec58a0329898855706043a24ce2f0e4854255b"
+    ],
+    "server.mjs": [
+      "4f5332c413d8b1fae7442f5685a6f868b76032a0d240ea8a52c64961dcf652d9",
+      "3f8f545b11b72e7761e6a121a5e2eeae36ec036046bfec246282d0eed40018bf",
+      "ea4e7851a1272df9626efca1145268463e08c2a16a1d1ed4c2f46900d385f35a"
+    ],
+    "src/gsap-3.15.1-browser.tgz": [
+      null,
+      "7501cdf4a732dc1f90969a0d94cf99176575b87ce40d5199e3f5932776a80562"
+    ],
+    "src/sections.mjs": [
+      "f57d0e6a3debfba52b8c2ced75ce0f24202a48e998884fec496f932b0bb5b502",
+      null,
+      "23154fd0deae10bdd24f603828f20748d280702fae3221482171a8d5dbd32a47"
+    ],
+    "tests/browser.cjs": [
+      "6a3e9e193376f28409173929889d5f40eb9b5a442706d9f2d8d63330e05fb9d1",
+      "1733656c4f3906bc8e1310c8cf5240a2032b58062b3d0e5b38b757ef10270c37",
+      "16ed7a2560f9d79d7d0c5a773dc6cdcf07ba8f64899408a4ce0b703ee60c931e"
+    ],
+    "tests/homepage.test.mjs": [
+      "a491ed9dc1044fc677b1c2a694d8a8979a4723e7c7b1836d79ae857bff9f8b40",
+      "6cc68ecb482b2d0867bb592124136b72825fddde02e1ab127a6b0a662f5a4172",
+      "4a3d06832b5c75d8c5ff3653b70554f76ce94e58c366894f38d9d98b6e50eab7"
+    ],
+    "tests/transitions.test.mjs": [
+      "324401ea583cbf172447f244086eeed2ae44dccd18e3be49a5a8e83d9e5f348a",
+      null,
+      "02ad15232d86059dd6a18fd58a55a79b30014231c57fd6cfec7918dfddcced74"
+    ],
+    "update.mjs": [
+      "5781a36336dd1350d4ad44aaff2b1bde01b197494c2ad8370b78afde8d2de28b",
+      "4136d9eadb18eb382b371d591dc67bd195435daab9b3ddfd966339e27c376a4f",
+      "5c66d4dfebf01f650370f35297ae54e561cac6725c13a07e87aeef1b8af3c87c"
+    ]
+  }
+}
