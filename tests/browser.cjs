@@ -7,7 +7,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 
 (async()=>{
-  const {handle}=await import('../server.mjs');
+  const {handle}=await import('../local-server.mjs');
   const temp=fs.mkdtempSync(path.join(os.tmpdir(),'ayura-browser-'));
   const server=http.createServer((req,res)=>handle(req,res,temp));
   let browser;

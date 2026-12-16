@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {Readable} from 'node:stream';
 import {randomBytes} from 'node:crypto';
-import {handle,validate,readRequest} from '../server.mjs';
+import {handle,validate,readRequest} from '../local-server.mjs';
 import {treatments,discovery} from '../src/content.mjs';
 import schedule from '../dist/assets/schedule.js';
 
@@ -71,7 +71,7 @@ test('All eight canonical pages, navigation, alt text, schema, images and intern
   console.log('Checked',resources.size,'distinct destinations and',anchors.length,'fragment links.');
 });
 test('Unknown routes, private files and server code are never published',async()=>{
-  for(const url of ['/not-found/','/private/inbox.key','/src/clinic.json','/server.mjs','/assets/../src/content.mjs']){
+  for(const url of ['/not-found/','/private/inbox.key','/src/clinic.json','/local-server.mjs','/assets/../src/content.mjs']){
     const res=await request(url);
     assert.equal(res.status,404);
     assert.ok(res.body.includes('noindex'));
