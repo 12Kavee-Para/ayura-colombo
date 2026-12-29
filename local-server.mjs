@@ -6,13 +6,14 @@ import {fileURLToPath} from 'node:url';
 import {treatments,discovery} from './src/content.mjs';
 import schedule from './dist/assets/schedule.js';
 
-const root=fileURLToPath(new URL('./dist/',import.meta.url));
+const bilingual=process.argv.includes('--bilingual');
+const root=fileURLToPath(new URL(bilingual?'./AYURA/dist/':'./dist/',import.meta.url));
 const inbox=resolve(process.env.AYURA_INBOX||fileURLToPath(new URL('./private/',import.meta.url)));
 const publiclyServed=new Set(readdirSync(root,{recursive:true,withFileTypes:true})
   .filter(x=>x.isFile()).map(x=>resolve(x.parentPath,x.name).slice(root.length-1).split(sep).join('/')));
 const types={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',js:'text/javascript; charset=utf-8',
   xml:'application/xml; charset=utf-8',txt:'text/plain; charset=utf-8',png:'image/png',jpg:'image/jpeg',
-  gif:'image/gif',svg:'image/svg+xml',webp:'image/webp',woff2:'font/woff2'};
+  jpeg:'image/jpeg',ttf:'font/ttf',gif:'image/gif',svg:'image/svg+xml',webp:'image/webp',woff2:'font/woff2'};
 const headers={'X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin',
   'X-Frame-Options':'DENY','Permissions-Policy':'camera=(), microphone=(), geolocation=()',
   'Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'"};
@@ -113,12 +114,15 @@ export async function handle(req,res,dir=inbox){
     }
     if(!['GET','HEAD'].includes(req.method))return error(405,'Method not allowed.');
     let path=url.pathname;
+    if(bilingual && path.startsWith('/treatments/'))return respond(307,types.txt,'',{'Location':'/#treatments'});
+    if(path.startsWith('//')&&bilingual)return respond(404,types.txt,'Page not found');
     if(path.startsWith('//'))return respond(404,types.html,readFileSync(root+'404.html'));
     if(path.endsWith('/index.html'))return respond(308,types.txt,'',{'Location':path.slice(0,-10)+url.search});
     if(!path.endsWith('/')&&publiclyServed.has(path+'/index.html'))
       return respond(308,types.txt,'',{'Location':path+'/'+url.search});
     if(path.endsWith('/'))path+='index.html';
     const missing=!publiclyServed.has(path)||path==='/404.html';
+    if(missing&&bilingual)return respond(404,types.txt,'Page not found');
     if(missing)path='/404.html';
     const type=types[path.split('.').at(-1)];
     if(path==='/assets/styles.css' && publiclyServed.has('/assets/roots-motion.webp')){

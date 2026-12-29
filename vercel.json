@@ -2,7 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": "npm run build",
-  "outputDirectory": "dist",
+  "outputDirectory": "AYURA/dist",
+  "redirects": [
+    { "source": "/treatments/:path*", "destination": "/#treatments", "permanent": false }
+  ],
   "trailingSlash": true,
   "headers": [
     {

@@ -1,4 +1,19 @@
-# AYURA Ayurvedic Wellness
+# AYURA Colombo
+
+The active English and Sinhala website is in [AYURA](AYURA/README.md). The two language choices sit beside Menu on every page. Each points to the same page in the other language.
+
+Run these commands from the repository root with Node.js 22.16 or newer.
+
+```sh
+npm run build
+npm start
+```
+
+Open http://127.0.0.1:4173/ or http://127.0.0.1:4173/si/#vision. Run `node src/check.mjs` for the bilingual site checks. Vercel serves `AYURA/dist`. Update the files inside `AYURA/` when importing a newer bilingual ZIP.
+
+The bilingual contact form, WhatsApp drafts and assistant remain local previews. The previous site and its local request service are available through `npm run start:legacy`. The instructions below apply to that older version.
+
+## Previous English site
 
 The website has a home page, five treatment pages, Our Story and Contact Us. It uses the supplied AYURA lotus, project photographs and two additional AI-generated treatment illustrations. The scenes illustrate the services and do not identify a real employee or premises.
 
@@ -46,10 +61,10 @@ For development, run `npm ci --offline --ignore-scripts` from the project folder
 
 ```sh
 cd /home/yora/projects/ayurveda
-npm start
+npm run start:legacy
 ```
 
-Open [the local site](http://127.0.0.1:4173/). The server only listens on this computer. Press Ctrl+C when finished. Use `PORT=4180 npm start` to select another local port.
+Open [the local site](http://127.0.0.1:4173/). The server only listens on this computer. Press Ctrl+C when finished. Use `PORT=4180 npm run start:legacy` to select another local port.
 
 To review without Node, open `dist/index.html` in a browser. You can also run `npm run preview:offline` to generate a self-contained `AYURA.html` for review on a phone or laptop. Offline requests download to the guest’s device and never reach the inbox. Do not publish the offline review file as the website.
 
@@ -74,7 +89,7 @@ The supplied homepage description mentions certified care and a life free from p
 After edits, run the following commands and restart the local server.
 
 ```sh
-npm run build
+npm run build:legacy
 npm test
 npm run preview:offline
 ```

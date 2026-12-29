@@ -7,13 +7,15 @@
     "node": ">=22.16"
   },
   "scripts": {
-    "build": "node build.mjs",
-    "start": "node local-server.mjs",
-    "test": "node tests/site.test.mjs && node tests/homepage.test.mjs && node tests/transitions.test.mjs",
+    "build": "cd AYURA && node src/build.mjs && node src/check.mjs",
+    "start": "node local-server.mjs --bilingual",
+    "test": "node src/check.mjs && node tests/site.test.mjs && node tests/homepage.test.mjs && node tests/transitions.test.mjs",
     "test:browser": "node tests/browser.cjs",
     "preview:offline": "node preview.mjs",
     "inbox": "node local-server.mjs inbox",
-    "stats": "node local-server.mjs stats"
+    "stats": "node local-server.mjs stats",
+    "build:legacy": "node build.mjs",
+    "start:legacy": "node local-server.mjs"
   },
   "dependencies": {
     "gsap": "file:src/gsap-3.15.1-browser.tgz"

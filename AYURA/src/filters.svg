@@ -1,0 +1,24 @@
+<svg class="filter" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<filter id="brand-ink" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="1.09 0.08 0 0 0   0 1.14 0.1 0 0   0 0.08 1.17 0 0   0 5.9 0 0 -0.12"/>
+</filter>
+<filter id="brand-light" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="0 0 0 0 1   0 1 0 0 0   0 1 0 0 0   0 6.9 0 0 -.15"/>
+<feComponentTransfer>
+<feFuncG type="table" tableValues=".98 .97 .95 .88 .82 .78 .78 .78 .78"/>
+<feFuncB type="table" tableValues=".91 .87 .84 .66 .51 .45 .45 .45 .45"/>
+</feComponentTransfer>
+</filter>
+<filter id="brand-paper" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="1 0 0 0 0   0 1 0 0 0   0 0 1 0 0   0 6.2 0 0 -.13"/>
+</filter>
+
+<filter id="sunlit-leaves" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+<!-- Only the high blue values in the lettering select the gold tint.
+     The canopy retains its green tonal range. -->
+<feColorMatrix in="SourceGraphic" y="35%" height="50%" result="letters" type="matrix" values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1   0 0 2.45 0 -1.19"/>
+<feColorMatrix in="SourceGraphic" result="gold" type="matrix" values=".97 0 0 0 0   0 .79 0 0 0   0 0 .325 0 0   0 0 0 1 0"/>
+<feComposite in="gold" in2="letters" operator="in" result="tint"/>
+<feComposite in="tint" in2="SourceGraphic" operator="over"/>
+</filter>
+</defs></svg>
