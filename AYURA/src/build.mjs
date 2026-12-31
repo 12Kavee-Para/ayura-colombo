@@ -114,6 +114,7 @@ for(const lang of languages){
 <html lang="${lang}-LK" data-fade-transition>
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>@view-transition{navigation:auto}</style>
 ${path==='/'?`<script src="/language.js"></script>`:''}
 <title>${heading}</title><meta name="description" content="${desc}"><meta name="theme-color" content="#0b3b3c">
 <meta property="og:title" content="${heading}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${base}/assets/${hero}.webp">
@@ -184,6 +185,11 @@ ${path==='/'?`<script src="/language.js"></script>`:''}
         <div class="arches">${families.map(arch).join('')}</div>
         <button class="explore-next">${t('Scroll to explore','පහළට යන්න')}${icon('arrow')}</button></div>
         ${families.map((f,i)=>focus(f,i)).join('')}
+        <div class="group-nav" role="group" aria-label="${t('Browse massage groups','සත්කාර කාණ්ඩ බලන්න')}" hidden>
+          <button data-step="-1" aria-label="${t('Previous section','පෙර කොටස')}">${icon('down')}</button>
+          <span aria-live="polite"></span>
+          <button data-step="1" aria-label="${t('Next section','ඊළඟ කොටස')}">${icon('down')}</button>
+        </div>
       </section>${petals}
     </div></div>
     <section class="expect block" id="expect"><div class="ornament">${icon('lotus')}</div>

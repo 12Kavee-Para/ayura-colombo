@@ -10,6 +10,7 @@
     "build": "cd AYURA && node src/build.mjs && node src/check.mjs",
     "start": "node local-server.mjs --bilingual",
     "test": "node src/check.mjs && node tests/site.test.mjs && node tests/homepage.test.mjs && node tests/transitions.test.mjs",
+    "test:mobile": "node tests/bilingual-mobile.cjs",
     "test:browser": "node tests/browser.cjs",
     "preview:offline": "node preview.mjs",
     "inbox": "node local-server.mjs inbox",

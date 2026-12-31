@@ -46,3 +46,11 @@ For real forms, implement the server endpoints separately. Validate the request 
 ## Review
 
 Check both language routes at desktop and mobile widths. Scroll down through Roots, Mission, Vision, the lotus, the four groups, visit steps and FAQ. Scroll back up quickly. Try the menu with Escape, follow every category, switch time filters and compare the detail pages. Check the footer, both assistant panels and the local form steps. Repeat with reduced motion. Keep a copy of the last verified release for rollback.
+
+### Mobile release checks
+
+The pinned sequence uses the visible viewport for layout and keeps its scroll distances stable while the browser toolbar moves. When there is less room, the site first reduces spacing. Landscape phones, enlarged text that does not fit and reduced motion use regular document flow so the content stays accessible. A short vertical swipe can advance one screen inside the pinned area. The treatment groups also have previous and next buttons. The footer starts after the floating support shortcuts leave the screen.
+
+From the repository root, run `npm run build`, `npm test` and `npm run test:mobile`. The optional browser test needs Playwright available to Node and Chrome installed, or `CHROME_BIN` pointing to Chromium. It starts a local server and checks both languages with touch input. It never sends a message or a form.
+
+Before release, repeat the Sinhala 360 × 780 to 360 × 730 resize with the last treatment open. Only the current list should be visible. Rotate and return, then check the two support shortcuts, the language switch, the visit actions and the FAQ. Compare the deployed English and Sinhala routes with the commit under review. If a release regresses, revert the affected commit on the production branch and verify the replacement deployment.
